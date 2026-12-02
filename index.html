@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website showcasing web development projects, skills, and contact information." />
+  <title>My Portfolio | Web Developer</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#hero" class="logo">Portfolio<span>.</span></a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Toggle dark mode"
+          >
+            🌙
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Alex Morgan</h1>
+          <p class="subtitle">Front-End Web Developer &amp; UI Designer</p>
+          <p class="hero-description">
+            I build accessible, responsive, and interactive web applications using HTML, CSS, and JavaScript.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Crect width='320' height='320' rx='160' fill='%234f46e5'/%3E%3Ccircle cx='160' cy='120' r='52' fill='%23e0e7ff'/%3E%3Cpath d='M75 265c12-52 52-78 85-78s73 26 85 78' fill='%23e0e7ff'/%3E%3C/svg%3E"
+            alt="Portrait illustration of Alex Morgan, Front-End Web Developer"
+            width="320"
+            height="320"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+          I am a passionate web developer focused on crafting clean, user-friendly interfaces and writing maintainable code.
+          I enjoy turning complex problems into simple, accessible, and responsive digital experiences.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <ul class="skills-grid" aria-label="Technical skills">
+          <li class="skill-card">HTML5 &amp; Semantic Markup</li>
+          <li class="skill-card">CSS3, Flexbox &amp; Grid</li>
+          <li class="skill-card">JavaScript (ES6+)</li>
+          <li class="skill-card">Responsive Web Design</li>
+          <li class="skill-card">Web Accessibility (WCAG)</li>
+          <li class="skill-card">Git &amp; GitHub Pages</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="filter-buttons" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="web">Web</button>
+          <button type="button" class="filter-btn" data-filter="javascript">JavaScript</button>
+          <button type="button" class="filter-btn" data-filter="design">UI/UX</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="web">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='220' viewBox='0 0 400 220'%3E%3Crect width='400' height='220' fill='%23312e81'/%3E%3Crect x='30' y='30' width='340' height='35' rx='6' fill='%236366f1'/%3E%3Crect x='30' y='85' width='160' height='100' rx='8' fill='%234f46e5'/%3E%3Crect x='210' y='85' width='160' height='100' rx='8' fill='%23818cf8'/%3E%3C/svg%3E"
+              alt="Screenshot preview of Responsive Landing Page project"
+              width="400"
+              height="220"
+            />
+            <div class="project-body">
+              <h3>Responsive Landing Page</h3>
+              <p>A mobile-first landing page built with semantic HTML5 and modern CSS Grid layout.</p>
+              <span class="tag">Web</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="javascript">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='220' viewBox='0 0 400 220'%3E%3Crect width='400' height='220' fill='%230f172a'/%3E%3Crect x='40' y='35' width='320' height='40' rx='6' fill='%230ea5e9'/%3E%3Crect x='40' y='95' width='320' height='24' rx='4' fill='%23334155'/%3E%3Crect x='40' y='135' width='320' height='24' rx='4' fill='%23334155'/%3E%3Crect x='40' y='175' width='200' height='24' rx='4' fill='%2338bdf8'/%3E%3C/svg%3E"
+              alt="Screenshot preview of Interactive Task Manager application"
+              width="400"
+              height="220"
+            />
+            <div class="project-body">
+              <h3>Interactive Task Manager</h3>
+              <p>A dynamic to-do app featuring local storage persistence, filtering, and keyboard shortcuts.</p>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="design">
+            <img
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='220' viewBox='0 0 400 220'%3E%3Crect width='400' height='220' fill='%231e293b'/%3E%3Ccircle cx='120' cy='110' r='55' fill='%23ec4899'/%3E%3Ccircle cx='210' cy='110' r='55' fill='%238b5cf6' fill-opacity='0.85'/%3E%3Ccircle cx='290' cy='110' r='40' fill='%2314b8a6'/%3E%3C/svg%3E"
+              alt="Screenshot preview of Accessible Design System components"
+              width="400"
+              height="220"
+            />
+            <div class="project-body">
+              <h3>Accessible Design System</h3>
+              <p>A reusable UI component library with high-contrast color tokens and ARIA support.</p>
+              <span class="tag">UI/UX</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> Alex Morgan. Built with HTML, CSS &amp; JavaScript.</p>
+      <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">
+        ↑ Top
+      </button>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
